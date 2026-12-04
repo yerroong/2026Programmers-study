@@ -1,8 +1,9 @@
 # 2026Programmers-study
 This is an auto push repository for Baekjoon Online Judge created with [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub).
 
-> 2026년 프로그래머스 코딩테스트 문제 풀이 스터디용 레포지토리입니다.
+> 2026년 ~ 2027년 프로그래머스 코딩테스트 문제 풀이 스터디용 레포지토리입니다.
 > [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub) 익스텐션을 통해 해결한 문제가 자동으로 커밋됩니다.
+파이썬 프로그래머스 기준 실버 중~골드, SQL LV.4 수준을 목표로 진행합니다.
 
 ## 📚 공부 언어
 - **Python** 
